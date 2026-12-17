@@ -1,0 +1,88 @@
+:root {
+  /* Light Theme (Default - Tiny RDM style) */
+  --bg-app: #f5f6f8;
+  --bg-surface: #ffffff;
+  --bg-subtle: #f7f8fa;
+  --bg-hover: #f0f1f4;
+  --bg-active: #fceced;
+  --bg-input: #ffffff;
+  --bg-code: #fafafa;
+
+  --border-color: #e5e7eb;
+  --border-light: #eef0f3;
+
+  --text-primary: #1f2329;
+  --text-secondary: #5c626b;
+  --text-muted: #8c939d;
+
+  --accent: #e5484d;
+  --accent-hover: #d1343a;
+  --accent-soft: #fdecee;
+  --accent-border: #f5b8bb;
+
+  --success: #16a34a;
+  --warning: #d97706;
+  --danger: #dc2626;
+  --info: #2563eb;
+
+  /* Redis Type Badges */
+  --type-s-bg: #efeafc;
+  --type-s-fg: #7c3aed;
+  --type-h-bg: #e8f2ff;
+  --type-h-fg: #2563eb;
+  --type-l-bg: #e8f8ee;
+  --type-l-fg: #16a34a;
+  --type-se-bg: #fff3e6;
+  --type-se-fg: #ea580c;
+  --type-z-bg: #fdecee;
+  --type-z-fg: #dc2626;
+  --type-o-bg: #f1f5f9;
+  --type-o-fg: #64748b;
+
+  --highlight-bg: #fef08a;
+  --highlight-fg: #1f2329;
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.05);
+  --shadow-md: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+:root[data-theme='dark'] {
+  --bg-app: #14161a;
+  --bg-surface: #1b1e24;
+  --bg-subtle: #20242c;
+  --bg-hover: #282d37;
+  --bg-active: #3a2328;
+  --bg-input: #171a20;
+  --bg-code: #181b21;
+
+  --border-color: #2c313c;
+  --border-light: #242832;
+
+  --text-primary: #e6e8ec;
+  --text-secondary: #a6adb8;
+  --text-muted: #6f7682;
+
+  --accent: #ef5358;
+  --accent-hover: #f46c70;
+  --accent-soft: #3a2328;
+  --accent-border: #6d3135;
+
+  --type-s-bg: #2f234a;
+  --type-s-fg: #b794f4;
+  --type-h-bg: #1e314f;
+  --type-h-fg: #60a5fa;
+  --type-l-bg: #1b3828;
+  --type-l-fg: #4ade80;
+  --type-se-bg: #422b19;
+  --type-se-fg: #fb923c;
+  --type-z-bg: #462127;
+  --type-z-fg: #f87171;
+  --type-o-bg: #2a2f3a;
+  --type-o-fg: #94a3b8;
+
+  --highlight-bg: #854d0e;
+  --highlight-fg: #fef9c3;
+
+  --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.25);
+  --shadow-md: 0 10px 30px rgba(0, 0, 0, 0.45);
+}

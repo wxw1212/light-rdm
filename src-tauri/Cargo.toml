@@ -1,0 +1,27 @@
+[package]
+name = "light-rdm"
+version = "1.0.0"
+description = "LightRDM - 轻量级本地 Redis 桌面客户端 (Tauri 2 + Rust)"
+authors = ["LightRDM"]
+edition = "2021"
+
+[lib]
+name = "light_rdm_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-dialog = "2"
+tokio = { version = "1", features = ["full"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+redis = { version = "0.27", features = ["tokio-comp", "tokio-rustls-comp", "cluster-async"] }
+russh = "0.46"
+russh-keys = "0.46"
+async-trait = "0.1"
+chrono = "0.4"
+base64 = "0.22"
+futures-util = "0.3"
